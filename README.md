@@ -3,6 +3,9 @@
 </p>
 
 <p align="center">
+  <a href="https://chetan-sharma04.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-chetan--sharma04.github.io-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio Website" />
+  </a>
   <a href="mailto:sharma.chetu04@gmail.com">
     <img src="https://img.shields.io/badge/Email-sharma.chetu04%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
   </a>
@@ -87,4 +90,4 @@ To keep every project reviewable by engineering leaders and architects within mi
 
 - **GitHub:** [github.com/Chetan-sharma04](https://github.com/Chetan-sharma04)
 - **Email:** [sharma.chetu04@gmail.com](mailto:sharma.chetu04@gmail.com)
-- **Portfolio Site:** *Coming soon at `chetan-sharma04.github.io`*
+- **Portfolio Site:** [chetan-sharma04.github.io](https://chetan-sharma04.github.io)
