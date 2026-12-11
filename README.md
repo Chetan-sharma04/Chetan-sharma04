@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header-banner.svg" alt="Chetan Prakash Sharma — AI Architect & Senior Agentic AI Engineer" width="100%" />
+  <img src="./assets/header-banner.svg" alt="Chetan Prakash Sharma — Principal AI Architect & Consultant" width="100%" />
 </p>
 
 <p align="center">
@@ -13,14 +13,14 @@
     <img src="https://img.shields.io/badge/GitHub-Chetan--sharma04-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" />
   </a>
   <img src="https://img.shields.io/badge/Focus-Agentic%20AI%20%7C%20RAG%20%7C%20Multi--Cloud-0F172A?style=for-the-badge&logo=icloud&logoColor=34D399" alt="Focus" />
-  <img src="https://img.shields.io/badge/Target%20Roles-AI%20Architect%20%7C%20Senior%20AI%20Engineer-0F172A?style=for-the-badge&logo=diagramsdotnet&logoColor=818CF8" alt="Target Roles" />
+  <img src="https://img.shields.io/badge/Role-Principal%20AI%20Architect%20%26%20Consultant-0F172A?style=for-the-badge&logo=diagramsdotnet&logoColor=818CF8" alt="Principal AI Architect and Consultant" />
 </p>
 
 ---
 
 ## Executive Summary
 
-I design and build **production-grade Agentic AI systems, Enterprise RAG platforms, and distributed cloud architectures** across **AWS** and **Azure**.
+I serve as a **Principal AI Architect & Consultant**, designing and delivering **production-grade Agentic AI systems, Enterprise RAG platforms, and distributed cloud architectures** across **AWS** and **Azure**.
 
 My engineering focus goes beyond prompt wrappers — I architect reliable, observable, and scalable AI systems with **LangGraph**, **Model Context Protocol (MCP)**, **hybrid retrieval pipelines**, **human-in-the-loop governance**, and **end-to-end LLMOps**.
 
