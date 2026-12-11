@@ -1,0 +1,50 @@
+<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="240" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="36" y="38" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="1.5">
+    PRODUCTION AI REFERENCE ARCHITECTURE — END-TO-END BLUEPRINT
+  </text>
+
+  <!-- Column 1: Ingestion & Knowledge -->
+  <rect x="36" y="60" width="250" height="146" rx="10" fill="#1E293B" stroke="#334155"/>
+  <text x="54" y="88" fill="#38BDF8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">1. Ingestion &amp; Knowledge</text>
+  <text x="54" y="114" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">• OCR &amp; Document Parsing</text>
+  <text x="54" y="138" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">• Pydantic Schema Validation</text>
+  <text x="54" y="162" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">• Hybrid Search (BM25 + Vector)</text>
+  <text x="54" y="186" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">• Cross-Encoder Reranking</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M 294 133 L 322 133" stroke="#64748B" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 317 128 L 324 133 L 317 138" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Column 2: Agentic Control Plane -->
+  <rect x="328" y="60" width="254" height="146" rx="10" fill="#1E293B" stroke="#334155"/>
+  <text x="346" y="88" fill="#818CF8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">2. Agentic Control Plane</text>
+  <text x="346" y="114" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">• LangGraph Multi-Agent DAGs</text>
+  <text x="346" y="138" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">• MCP Client / Server Tooling</text>
+  <text x="346" y="162" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">• Human-in-the-Loop Approvals</text>
+  <text x="346" y="186" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">• Stateful Memory &amp; Retries</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M 590 133 L 618 133" stroke="#64748B" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 613 128 L 620 133 L 613 138" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Column 3: Cloud & Distributed Runtime -->
+  <rect x="624" y="60" width="254" height="146" rx="10" fill="#1E293B" stroke="#334155"/>
+  <text x="642" y="88" fill="#34D399" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">3. Cloud &amp; Runtime</text>
+  <text x="642" y="114" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">• FastAPI Async Microservices</text>
+  <text x="642" y="138" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">• AWS (ECS, SageMaker, IoT, RDS)</text>
+  <text x="642" y="162" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">• Azure AI &amp; Kubernetes (EKS/AKS)</text>
+  <text x="642" y="186" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">• PostgreSQL / pgvector &amp; CI/CD</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <path d="M 886 133 L 914 133" stroke="#64748B" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 909 128 L 916 133 L 909 138" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Column 4: Observability & Eval -->
+  <rect x="920" y="60" width="244" height="146" rx="10" fill="#1E293B" stroke="#334155"/>
+  <text x="938" y="88" fill="#FBBF24" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">4. Observability &amp; Eval</text>
+  <text x="938" y="114" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">• OpenTelemetry Distributed Traces</text>
+  <text x="938" y="138" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">• Langfuse Prompt &amp; Cost Tracking</text>
+  <text x="938" y="162" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">• Prometheus &amp; Grafana Metrics</text>
+  <text x="938" y="186" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">• Hallucination &amp; Retrieval Evals</text>
+</svg>

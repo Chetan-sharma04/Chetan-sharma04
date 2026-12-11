@@ -1,0 +1,82 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- Subtle Glow Circles -->
+  <circle cx="1020" cy="70" r="140" fill="#38BDF8" opacity="0.06"/>
+  <circle cx="180" cy="240" r="120" fill="#818CF8" opacity="0.06"/>
+
+  <!-- Top Accent Line -->
+  <rect x="64" y="48" width="96" height="4" rx="2" fill="url(#accentGrad)"/>
+
+  <!-- Role Tag -->
+  <text x="64" y="84" fill="#38BDF8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2.2">
+    AI ARCHITECT &amp; SENIOR AGENTIC AI ENGINEER
+  </text>
+
+  <!-- Name -->
+  <text x="64" y="142" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="700">
+    Chetan Prakash Sharma
+  </text>
+
+  <!-- Subtitle -->
+  <text x="64" y="182" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400">
+    Architecting Production-Grade Multi-Agent Systems, Enterprise RAG &amp; Multi-Cloud AI
+  </text>
+
+  <!-- Capability Pills -->
+  <g transform="translate(64, 214)">
+    <rect x="0" y="0" width="168" height="34" rx="17" fill="#1E293B" stroke="#334155"/>
+    <text x="84" y="22" text-anchor="middle" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13" font-weight="500">LangGraph &amp; MCP</text>
+
+    <rect x="182" y="0" width="176" height="34" rx="17" fill="#1E293B" stroke="#334155"/>
+    <text x="270" y="22" text-anchor="middle" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13" font-weight="500">Enterprise RAG &amp; OCR</text>
+
+    <rect x="372" y="0" width="172" height="34" rx="17" fill="#1E293B" stroke="#334155"/>
+    <text x="458" y="22" text-anchor="middle" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13" font-weight="500">AWS &amp; Azure Cloud</text>
+
+    <rect x="558" y="0" width="196" height="34" rx="17" fill="#1E293B" stroke="#334155"/>
+    <text x="656" y="22" text-anchor="middle" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13" font-weight="500">LLMOps &amp; Observability</text>
+  </g>
+
+  <!-- Right-side Architecture Node Graphic -->
+  <g transform="translate(920, 62)" opacity="0.92">
+    <rect x="0" y="0" width="216" height="176" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+    <text x="18" y="28" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">SYSTEM TOPOLOGY</text>
+
+    <!-- Nodes -->
+    <rect x="18" y="46" width="180" height="28" rx="6" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+    <text x="108" y="64" text-anchor="middle" fill="#E0F2FE" font-family="ui-monospace, monospace" font-size="11">Orchestrator (LangGraph)</text>
+
+    <line x1="64" y1="74" x2="64" y2="94" stroke="#475569" stroke-width="1.5"/>
+    <line x1="152" y1="74" x2="152" y2="94" stroke="#475569" stroke-width="1.5"/>
+
+    <rect x="18" y="94" width="84" height="28" rx="6" fill="#1E293B" stroke="#818CF8" stroke-width="1"/>
+    <text x="60" y="112" text-anchor="middle" fill="#E0E7FF" font-family="ui-monospace, monospace" font-size="11">MCP Tools</text>
+
+    <rect x="114" y="94" width="84" height="28" rx="6" fill="#1E293B" stroke="#34D399" stroke-width="1"/>
+    <text x="156" y="112" text-anchor="middle" fill="#D1FAE5" font-family="ui-monospace, monospace" font-size="11">Hybrid RAG</text>
+
+    <line x1="108" y1="122" x2="108" y2="136" stroke="#475569" stroke-width="1.5"/>
+
+    <rect x="18" y="136" width="180" height="24" rx="6" fill="#172554" stroke="#60A5FA" stroke-width="1"/>
+    <text x="108" y="152" text-anchor="middle" fill="#BFDBFE" font-family="ui-monospace, monospace" font-size="10">OTel · Langfuse · Guardrails</text>
+  </g>
+</svg>
