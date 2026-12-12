@@ -6,6 +6,12 @@
   <a href="https://chetan-sharma04.github.io">
     <img src="https://img.shields.io/badge/Portfolio-chetan--sharma04.github.io-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio Website" />
   </a>
+  <a href="https://www.linkedin.com/in/chetan-prakash-sharma/">
+    <img src="https://img.shields.io/badge/LinkedIn-Chetan%20Prakash%20Sharma-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+  </a>
+  <a href="https://chetan-sharma04.github.io/assets/Chetan_Prakash_Sharma_CV.pdf">
+    <img src="https://img.shields.io/badge/Resume-Download%20CV%20(PDF)-0F172A?style=for-the-badge&logo=adobeacrobatreader&logoColor=34D399" alt="Download CV PDF" />
+  </a>
   <a href="mailto:sharma.chetu04@gmail.com">
     <img src="https://img.shields.io/badge/Email-sharma.chetu04%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
   </a>
@@ -87,6 +93,9 @@ To keep every project reviewable by engineering leaders and architects within mi
 
 ## Connect
 
+- **Portfolio Site:** [chetan-sharma04.github.io](https://chetan-sharma04.github.io)
+- **LinkedIn:** [linkedin.com/in/chetan-prakash-sharma](https://www.linkedin.com/in/chetan-prakash-sharma/)
+- **Resume / CV:** [Download CV (PDF)](https://chetan-sharma04.github.io/assets/Chetan_Prakash_Sharma_CV.pdf)
+- **Phone:** `+91-8769661976`
 - **GitHub:** [github.com/Chetan-sharma04](https://github.com/Chetan-sharma04)
 - **Email:** [sharma.chetu04@gmail.com](mailto:sharma.chetu04@gmail.com)
-- **Portfolio Site:** [chetan-sharma04.github.io](https://chetan-sharma04.github.io)
