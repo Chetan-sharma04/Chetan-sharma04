@@ -40,16 +40,15 @@ My engineering focus goes beyond prompt wrappers — I architect reliable, obser
 
 ## Flagship Architecture & Engineering Portfolio
 
-> Focused on **6 core production pillars** — combining system design documentation, clean Python services, automated tests, deployment manifests, and evaluation harnesses.
+> **Five flagship enterprise AI architectures** across **Microsoft Azure**, **Amazon Web Services**, and **Red Hat OpenShift / Kubernetes** — interactive 5-view blueprints live at **[chetan-sharma04.github.io](https://chetan-sharma04.github.io)**.
 
-| # | System | Architecture Focus | Key Stack | Status |
+| # | System | Cloud / Cluster | Primary Pattern | Key Stack |
 | :--- | :--- | :--- | :--- | :--- |
-| **01** | **FleetPulse Nexus** *(Flagship)* | Multi-agent fleet intelligence, telemetry ingestion, predictive maintenance & HITL approvals | `LangGraph` `AWS IoT` `SageMaker` `ECS` `RDS` | `Blueprint / Next` |
-| **02** | **Enterprise RAG Platform** | Hybrid search (BM25 + vector), cross-encoder reranking, ingestion & eval pipeline | `FastAPI` `PostgreSQL` `pgvector` `RAG Eval` | `Blueprint / Next` |
-| **03** | **Agentic AI Framework** | Reusable orchestration runtime with MCP client/server, memory, retries & approvals | `LangGraph` `MCP` `Python` `Structured Tools` | `Blueprint / Next` |
-| **04** | **Document Intelligence Engine** | Multi-format OCR, parsing, confidence scoring & strict schema validation pipelines | `OCR` `Pydantic` `Document AI` `Validation` | `Blueprint / Next` |
-| **05** | **Multi-Cloud AI Architecture** | AWS & Azure reference topologies, Kubernetes deployment, networking, security & FinOps | `AWS` `Azure` `Kubernetes` `Terraform` `CI/CD` | `Blueprint / Next` |
-| **06** | **LLM Observability & Eval** | Distributed tracing, token/latency telemetry, retrieval quality & hallucination benchmarks | `OpenTelemetry` `Langfuse` `Prometheus` `Grafana` | `Blueprint / Next` |
+| **01** | **Sherlook AI 2.0** | `Microsoft Azure` | Multi-Agent RAG (Procurement) | `App Service` `Azure OpenAI` `AI Search` `Document Intelligence` `PostgreSQL` |
+| **02** | **FleetPulse Nexus** | `AWS` | Event-Driven + Agents + Predictive ML | `IoT Core` `SageMaker` `ECS / EKS` `LangGraph` `RDS` `pgvector` |
+| **03** | **BeetleBot** | `AWS (EKS)` | Enterprise Agentic RAG | `FastAPI` `LangGraph` `LLM Gateway` `Kafka` `Argo` `Langfuse` |
+| **04** | **Lastenheft Assistant** | `Red Hat OpenShift` | Planner–Executor–Reflection | `OpenShift` `FastAPI` `LangChain` `GPT-4o` `Pydantic` `OTel` `Unleash` |
+| **05** | **AVA Chatbot** | `Microsoft Azure` | Multimodal Document RAG | `FastAPI` `LangChain` `EasyOCR` `PyMuPDF` `FAISS` `PyTorch` |
 
 ### Selected Public Repositories
 
