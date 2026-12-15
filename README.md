@@ -58,8 +58,9 @@ My engineering focus goes beyond prompt wrappers — I architect reliable, obser
 
 ### Selected Public Repositories
 
-- **[BMW-task](https://github.com/Chetan-sharma04/BMW-task)** — Technical assessment reference solutions featuring an LLM conversational assistant (`GPT-4o`), binary classification pipeline, semantic/parts similarity finder, and timestamp utilities in Python.
-- **[Toptal-code](https://github.com/Chetan-sharma04/Toptal-code)** — Algorithmic problem-solving and clean Python implementations.
+- **[enterprise-agentic-ai-platform](https://github.com/Chetan-sharma04/enterprise-agentic-ai-platform)** — Local-first, provider-independent multi-agent orchestration platform (`LangGraph`, `FastAPI` SSE streaming, `Streamlit`, `SQLite` checkpointing, allowlisted tools, human-in-the-loop approvals, multi-format document ingestion, and PDF/DOCX exports).
+- **[End-to-end-Medical-Chatbot-using-Llama2-main](https://github.com/Chetan-sharma04/End-to-end-Medical-Chatbot-using-Llama2-main)** — End-to-end medical Q&A RAG chatbot grounded on *The Gale Encyclopedia of Medicine* using `Llama 2`, `LangChain`, `SentenceTransformers`, `Pinecone`, and `Flask`.
+- **[End-To-End-Gemini-Project-main](https://github.com/Chetan-sharma04/End-To-End-Gemini-Project-main)** — Multimodal Google Gemini application suite covering Q&A, vision image analysis, and multi-turn conversational history in `Streamlit`.
 
 ---
 
